@@ -1,0 +1,115 @@
+The config file is located in `plugins/BetterEnderChest/config.yml`. The default config file looks like this:
+
+```yaml
+BetterEnderChest:
+  language: en
+  saveFolderLocation: PLUGIN_FOLDER
+  drop: OBSIDIAN
+  dropSilkTouch: ITSELF
+  dropCreative: NOTHING
+  enderChestCompabilityMode: false
+  showDebugMessages: false
+AutoSave:
+  autoSaveIntervalSeconds: 300
+  saveTickIntervalTicks: 10
+  chestsPerSaveTick: 3
+  showAutoSaveMessage: false
+PrivateEnderChest:
+  rankUpgrades: 2
+  defaultSlots: 27
+  slotsUpgrade1: 27
+  slotsUpgrade2: 27
+PublicEnderChest:
+  showOnOpeningUnprotectedChest: false
+  showOnUsingCommand: false
+  defaultSlots: 27
+Groups:
+  default:
+  - world_nether
+  - world
+  - world_the_end
+Imports:
+  default: vanilla
+```
+
+### BetterEnderChest.language
+Which language file to use. For example, `en` will make BetterEnderChest read `translations-en.yml` and `nl` will make BetterEnderChest read `translations-nl.yml`.
+
+### BetterEnderChest.saveFolderLocation
+Set this to **SERVER_ROOT** to save the Ender Chest inventories in `/path/to/your/server/chests`, and set it to **PLUGIN_FOLDER** to save it to `path/to/your/server/plugins/BetterEnderChest/chests`. Names are case-sensitive. Every time you change this, **you must manually move the chests around.**
+
+### BetterEnderChest.drop
+Allows you to change the drop of the Ender Chest. Names are case-sensitive. Possible values:
+
+* **OBSIDIAN** - let it drop 8 obsidian
+* **ITSELF** - let it drop itself
+* **OBSIDIAN_WITH_EYE_OF_ENDER** - let it drop 8 obsidian and an Eye of Ender
+* **OBSIDIAN_WITH_ENDER_PEARL** - let it drop 8 obsidian and an Ender Pearl
+* **EYE_OF_ENDER** - let it drop just an Eye of Ender
+* **ENDER_PEARL** - let it drop just an Ender Pearl
+* **NOTHING** - let it drop absolutely nothing
+
+### BetterEnderChest.dropSilkTouch
+Allows you to change the drop of the Ender Chest when it is mined using a tool enchanted with the Silk Touch enchantment. You can use the same values as for BetterEnderChest.drop.
+
+### BetterEnderChest.dropCreative
+Allows you to change the drop of the Ender Chest when a player in creative mode destroys it. You can use the same values as for BetterEnderChest.drop.
+
+### BetterEnderChest.enderChestCompabilityMode
+When another plugin shows the standard Ender Chest to a player, BetterEnderChest will close that inventory and show it's own, correct, inventory instead. This setting won't help if other plugins are changing the standard Ender Chest. Plugin developers, click the Source link at the top of this page, I have put some instructions there on how to get the BetterEnderChest inventory.
+
+### BetterEnderChest.showDebugMessages
+Shows debug messages when an Ender Chest doesn't save or load. Most of the time this is harmless (in example an Ender Chest cannot be loaded because the user has never opened his/her Ender Chest before). If you want to help me debugging something, please turn this on.
+
+### AutoSave.autoSaveIntervalSeconds
+During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. This settings controls the frequency of the autosave. The autosave queue unloads the unused inventories, so make sure there are still frequent autosaves. Recommend: 3-15 minutes = 180-900 seconds.
+
+### AutoSave.saveTickIntervalTicks
+During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. After that, there is a frequent saveTick that saves some Ender Chests, and unloads them if necessary. This setting controls how often the saveTick is executed. There are normally 20 ticks in a second.
+
+### AutoSave.chestsPerSaveTick
+During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. After that, there is a frequent saveTick that saves some Ender Chests, and unloads them if necessary. This settings controls the amount of chests that get saved during the saveTick.
+
+### AutoSave.autoSaveMessage
+Set this to **true** to show a message when the plugin adds the chests to the autosave queue. Can be useful to test lag on your server. 
+
+Set this to **false** to disable the message.
+
+### PrivateEnderChest.rankUpgrades
+The number of upgrades that are available. More permission checks have to be done when this made higher, so don't make this higher than necesarry.
+
+### PrivateEnderChest.defaultSlots
+The slots in the private chest. Recommend: 1-54. Lower this if you think the chest is overpowered. If you use higher values than 54, you will see glitches (but the chest still functions):
+
+[![Too many rows](http://dev.bukkit.org/thumbman/images/41/644/175x200/2012-06-05_20.38.17.png.-m1.png)](http://dev.bukkit.org/bukkit-plugins/ender-chest/images/1-too-many-rows/)
+
+Using 180 slots...
+
+### PrivateEnderChest.slotsUpgrade1
+Players with the permission `betterenderchest.slots.upgrade1` will see this number of slots instead of the number in PrivateEnderChest.defaultSlots.
+
+### PrivateEnderChest.slotsUpgrade2/3/etc.
+Works the same as PrivateEnderChest.slotsUpgrade1 but with another number in both the config node and permission node. If the player has multiple upgrade nodes, the highest number will win.
+
+### PublicEnderChest.showOnOpeningUnprotectedChest
+If this is set to **false**, players who open an unprotected Ender Chest will see their own Ender inventory.
+
+If this is set to **true**, players who open an unprotected Ender Chest will see the public (server-wide) Ender inventory.
+
+### PublicEnderChest.showOnUsingCommand
+If this is set to **true**, the public Ender Chest will be opened when `/bec openinv`, `/bec viewinv` or `/enderchest` is called without any parameters. When your players have the correct permission node, (not only the node ending with `.self`) they can still bypass this.
+
+If this is set to **false**, the Ender Chest of the player will be opened when `/bec openinv`, `/bec viewinv` or `/enderchest` is called without any parameters. 
+
+### PublicEnderChest.defaultSlots
+The number of slots for the public Ender Chest. Works like the PrivateEnderChest.defaultSlots.
+
+### Imports
+For each group (see below) you can specify from which source it can import. Valid sources are `vanilla`, `none`, `multiinv`, `multiverse-inventories` and `worldinventories`. When you are importing from another plugin, the group name must match the group name of that plugin (names are case-insensitive). If you are using `vanilla`, only one group should import from vanilla, otherwise *items will be duplicated*.
+
+See the [[multiworld guide]] for an extensive tutorial about world groups.
+
+### Groups
+Here you can seperate the Ender Chest between worlds. Worlds in the same group have the same Ender Chest inventories, worlds in different groups have different Ender Chest inventories. You can't have multiple groups with the same name, and you can't have the same world in two or more groups. Missing worlds are automatically added to the group default. Every name will automatically be converted to lowercase.
+
+See the [[multiworld guide]] for an extensive tutorial about world groups.
