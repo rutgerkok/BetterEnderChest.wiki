@@ -33,8 +33,21 @@ Features:
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      Work in progress
+    <td>
+Installation<br>
+Changelog<br>
+Commands<br>
+Permissions<br>
+Frequently asked questions<br>
+Lockette guide<br>
+LWC guide<br>
+Multiworld guide<br>
+Translations<br>
+    </td>
+    <td>
+Source code<br>
+Servers
+
     </td>
   </tr>
 </table>
