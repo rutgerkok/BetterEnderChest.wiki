@@ -1,1 +1,0 @@
-Test for moving around homepages
