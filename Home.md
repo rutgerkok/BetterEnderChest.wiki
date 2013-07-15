@@ -46,8 +46,7 @@ Translations<br>
     </td>
     <td>
 Source code<br>
-Servers
-
+<a href="http://minecraft-mp.com/plugin/betterenderchest/">Servers</a>
     </td>
   </tr>
 </table>
