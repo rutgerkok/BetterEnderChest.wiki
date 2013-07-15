@@ -19,7 +19,7 @@ Features:
 <li>Default Ender Chest for new players</li>
 </ul>
     </td>
-    <td>
+    <td valign="top">
 <img src="http://dev.bukkit.org/media/images/47/252/BetterEnderChestSmall.png"> <br>
 <a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/files/31-better-ender-chest-v2-0-8/" class="button blue">
   <span class="octicon octicon-arrow-down"></span> Download 2.0.8
@@ -38,7 +38,7 @@ Installation<br>
 Changelog<br>
 Commands<br>
 Permissions<br>
-Frequently asked questions<br>
+<a href="/rutgerkok/BetterEnderChest/wiki/FAQ">Frequently asked questions</a><br>
 Lockette guide<br>
 LWC guide<br>
 Multiworld guide<br>
