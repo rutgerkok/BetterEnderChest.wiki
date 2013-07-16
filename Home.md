@@ -34,7 +34,7 @@ Features:
   </tr>
   <tr>
     <td>
-Installation<br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Installation">Installation</a><br>
 Changelog<br>
 Commands<br>
 <a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a><br>
