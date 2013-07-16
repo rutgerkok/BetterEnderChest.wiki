@@ -37,7 +37,8 @@ Features:
 Installation<br>
 Changelog<br>
 Commands<br>
-Permissions<br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a><br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Permissions">Permissions</a><br>
 <a href="/rutgerkok/BetterEnderChest/wiki/FAQ">Frequently asked questions</a><br>
 Lockette guide<br>
 LWC guide<br>
