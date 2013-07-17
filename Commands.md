@@ -11,7 +11,9 @@ It's also possible to open someone else's Ender Chest when you have the permissi
 
 `/enderchest <name>`
 
-When using an inventory name, the `PublicEnderChest.showOnUsingCommand` setting in the configuration file is ignored. As you should only give the nodes without the `.self` suffix to moderators, this shouldn't be a problem for people wanting to block private Endet Chests.
+When using an inventory name, the `PublicEnderChest.showOnUsingCommand` setting in the configuration file is ignored. As you should only give the nodes without the `.self` suffix to moderators, this shouldn't be a problem for people wanting to block private Ender Chests.
+
+You can put more things in the `name` parameter, see the bottom of this page for an overview.
 
 If you're wondering why the permission nodes are like that, it's because the command is actually an alias for both `/betterenderchest openinv [name]` and `/betterenderchest viewinv [name]`. Read more about those below.
 
@@ -42,7 +44,9 @@ Lists all cached Ender Chest inventories. Useful for debugging.
 
 Opens an Ender Chest remotely.
 
-If you give yor users the permission node `betterenderchest.command.openinv.self` instead of the normal `betterenderchest.command.openinv`, they will only be able to remotely open their own Ender Chest.
+When you have set `PublicEnderChest.showOnUsingCommand` to true in the [[configuration]] file, the default chest will be opened when no name is supplied. If it's set to false, your own Ender Chest will be opened.
+
+If you give yor users the permission node `betterenderchest.command.openinv.self` instead of the normal `betterenderchest.command.openinv`, they won't be able to supply the name parameter: they will only be able to remotely open their own Ender Chest or only the public Ender Chest, depending on your configuration.
 
 `/enderchest` is a more user-friendly alias for this command. See the top of this page for more detsils about that command.
 
@@ -51,7 +55,9 @@ If you give yor users the permission node `betterenderchest.command.openinv.self
 
 Views anyone's Ender Chest from anywhere. Editing the chest is not possible.
 
-If you give yor users the permission node `betterenderchest.command.viewinv.self` instead of the normal `betterenderchest.command.viewinv`, they will only be able to remotely view their own Ender Chest.
+When you have set `PublicEnderChest.showOnUsingCommand` to true in the [[configuration]] file, the default chest will be opened when no name is supplied. If it's set to false, your own Ender Chest will be opened for viewing.
+
+If you give yor users the permission node `betterenderchest.command.viewinv.self` instead of the normal `betterenderchest.command.viewinv`, they won't be able to supply the name parameter: they will only be able to remotely view their own Ender Chest or only the public Ender Chest, depending on your configuration.
 
 `/enderchest` is a more user-friendly alias for this command. See the top of this page for more detsils about that command.
 
@@ -66,6 +72,10 @@ Saves and unloads all cached Ender Chests and reloads the configuration files.
 Swaps two Ender Chests.
 
 ## The name parameter
+A lot of commands use the name parameter.
+
 The name is usually the name of a player. The player doesn't have to be online, but the player must have logged in at least once on the server (no problem if it was before BetterEnderChest was installed).
 
 You can also use `--publicchest` and `--defaultchest` to open the public Ender Chest and the default Ender Chest. If you don't know what those chests are, please read the [[installation instructions]] again.
+
+If you have multiple world groups with different Ender Chests, you can open an Ender Chest from another location using the `worldgroup/name` syntax. Let's say that Notch has an Ender Chest in the world group called `caves` and you are in another world group, you can open Notch's Ender Chest of that world group using `/enderchest caves/Notch`. No need to teleport to that world group first!
