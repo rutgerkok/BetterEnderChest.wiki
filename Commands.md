@@ -1,5 +1,5 @@
 ## The /enderchest command
-If you want your players to be able to remotely open or view their Ender Chest, this command is for you. The command is designed be as simple as possible for your players. The syntax to open your Ender Chest is as follows:
+If you want your players to be able to remotely open or view their Ender Chest, this command is for you. The command is designed to be as simple as possible for your players. The syntax to open your Ender Chest is as follows:
 
 `/enderchest`
 
@@ -13,9 +13,7 @@ It's also possible to open someone else's Ender Chest when you have the permissi
 
 When using an inventory name, the `PublicEnderChest.showOnUsingCommand` setting in the configuration file is ignored. As you should only give the nodes without the `.self` suffix to moderators, this shouldn't be a problem for people wanting to block private Ender Chests.
 
-You can put more things in the `name` parameter, see the bottom of this page for an overview.
-
-If you're wondering why the permission nodes are like that, it's because the command is actually an alias for both `/betterenderchest openinv [name]` and `/betterenderchest viewinv [name]`. Read more about those below.
+You can put more things in the `name` parameter, see the bottom of this page for an overview. If you're wondering why the permission nodes are like that, it's because the command is actually an alias for both `/betterenderchest openinv [name]` and `/betterenderchest viewinv [name]`. Read more about those below.
 
 ## The /betterenderchest command
 This is the main command of the plugin. It has multiple subcommands. You can get a list of them in-game by typing `/betterenderchest`.
