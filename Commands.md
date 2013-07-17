@@ -74,6 +74,6 @@ A lot of commands use the name parameter.
 
 The name is usually the name of a player. The player doesn't have to be online, but the player must have logged in at least once on the server (no problem if it was before BetterEnderChest was installed).
 
-You can also use `--publicchest` and `--defaultchest` to open the public Ender Chest and the default Ender Chest. If you don't know what those chests are, please read the [[installation instructions]] again.
+You can also use `--publicchest` and `--defaultchest` to open the public Ender Chest and the default Ender Chest. If you don't know what those chests are, please read the [[installation]] instructions again.
 
 If you have multiple world groups with different Ender Chests, you can open an Ender Chest from another location using the `worldgroup/name` syntax. Let's say that Notch has an Ender Chest in the world group called `caves` and you are in another world group, you can open Notch's Ender Chest of that world group using `/enderchest caves/Notch`. No need to teleport to that world group first!
