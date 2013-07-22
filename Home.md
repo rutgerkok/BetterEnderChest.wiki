@@ -35,8 +35,8 @@ Features:
   <tr>
     <td>
 <a href="/rutgerkok/BetterEnderChest/wiki/Installation">Installation</a><br>
-Changelog<br>
-Commands<br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Changelog">Changelog</a><br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Commands">Commands</a><br>
 <a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a><br>
 <a href="/rutgerkok/BetterEnderChest/wiki/Permissions">Permissions</a><br>
 <a href="/rutgerkok/BetterEnderChest/wiki/FAQ">Frequently asked questions</a><br>
@@ -46,7 +46,7 @@ Multiworld guide<br>
 Translations<br>
     </td>
     <td>
-Source code<br>
+<a href="/rutgerkok/BetterEnderChest">Source code</a><br>
 <a href="http://minecraft-mp.com/plugin/betterenderchest/">Servers</a>
     </td>
   </tr>
