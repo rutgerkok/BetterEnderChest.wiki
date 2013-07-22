@@ -5,59 +5,59 @@
 * Updated to Minecraft 1.6.1.
 
 ### Beta 2.0.6 for CraftBukkit 1.5.2-R1<small>(June 28, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/29-better-ender-chest-beta-v2-0-6/))</small> 
-* It seems that a recent build of Multiverse-Inventories broke BetterEnderChest. This file should fix that. However, I couldn't reproduce the issue myself, I have just added some additional null checks. //Please turn on {{{showDebugMessages}}} in the config.yml, so that you get notified when an inventory fails to load.// Hopefully inventories only fail to load when there's actually no data to load, but I'm not sure of that.
+* It seems that a recent build of Multiverse-Inventories broke BetterEnderChest. This file should fix that. However, I couldn't reproduce the issue myself, I have just added some additional null checks. *Please turn on `showDebugMessages` in the config.yml, so that you get notified when an inventory fails to load.* Hopefully inventories only fail to load when there's actually no data to load, but I'm not sure of that.
 * If you aren't using Multiverse-Inventories, it doesn't matter at all whether you are using this build or 2.0.5.
 
-### 2.0.5 for CraftBukkit 1.5.2-R0.1<small>(May 17, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/28-better-ender-chest-v2-0-5/))</small> 
+### 2.0.5 for CraftBukkit 1.5.2-R0.1<small>(May 17, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/28-better-ender-chest-v2-0-5/))</small> 
 * Fixed client disconnect when the title of the chest is too long. This bug was present in all BetterEnderChest versions, but became more apparent in 2.0, thanks to a default translation for the default Ender Chest that was too long.
 
-### Beta 2.0.4 for CraftBukkit 1.5.2-R0.1<small>(May 11, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/27-better-ender-chest-beta-v2-0-4/ ))</small>
+### Beta 2.0.4 for CraftBukkit 1.5.2-R0.1<small>(May 11, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/27-better-ender-chest-beta-v2-0-4/ ))</small>
 * Corrected 2.0.3's shift clicking behaviour. This should prevent opening the vanilla Ender Chest under certain circumstances.
 
-### Beta 2.0.3 for CraftBukkit 1.5.2-R0.1<small>(May 10, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/26-better-ender-chest-beta-v2-0-3/))</small> 
+### Beta 2.0.3 for CraftBukkit 1.5.2-R0.1<small>(May 10, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/26-better-ender-chest-beta-v2-0-3/))</small> 
 * Shift-right clicking the Ender Chest no longer opens it, to mimic Minecraft 1.5 behaviour. May blow up.
 * When the inventory closes, items glitched in disables slots are now dropped on the ground.
 * /enderchest will now use /bec viewinv when the player hasn't permission for /bec openinv, but has for /bec viewinv.
-* Added permission {{{betterenderchest.command.viewinv.self}}} to remotely view your own Ender Chest.
+* Added permission `betterenderchest.command.viewinv.self` to remotely view your own Ender Chest.
 * Fixed /bec reload.
 * Changed Ender Chest drops should now work correctly in all cases.
 * Fixed typo in default translation, added two more messages that can be translated.
 
-### 2.0.2 for CraftBukkit 1.5.2-R0.1<small>(May 3, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/25-better-ender-chest-v2-0-2/))</small> 
+### 2.0.2 for CraftBukkit 1.5.2-R0.1<small>(May 3, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/25-better-ender-chest-v2-0-2/))</small> 
 
 * Fix for saving/loading chests in wrong location. Old chest contents should reappear.
 
-### 2.0.1 for CraftBukkit 1.5.2-R0.1<small>(May 1, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/24-better-ender-chest-v2-0-1/))</small> 
+### 2.0.1 for CraftBukkit 1.5.2-R0.1<small>(May 1, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/24-better-ender-chest-v2-0-1/))</small> 
 
 * Compability update for Minecraft 1.5.2.
 
-### Beta 2.0 for CraftBukkit 1.5.1-R0.2<small>(April 28, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/23-better-ender-chest-beta-v2-0/))</small> 
+### Beta 2.0 for CraftBukkit 1.5.1-R0.2<small>(April 28, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/23-better-ender-chest-beta-v2-0/))</small> 
 
 * Most code has been rewritten.
-* //**Renamed all {{{betterenderchest.rows}}} permissions to {{{betterenderchest.slots}}}.**//
-* Removed the {{{betterenderchest.command.openinv.other}}} permission, as it did exactly the same as {{{betterenderchest.command.openinv}}} .
+* ***Renamed all `betterenderchest.rows` permissions to `betterenderchest.slots`.***
+* Removed the `betterenderchest.command.openinv.other` permission, as it did exactly the same as `betterenderchest.command.openinv` .
 * Fixed chest opening and closing animation not playing.
 * On installation, BetterEnderChest will now automatically setup the correct groups and imports for people with MutliInv/Multiverse-Inventories/WorldInventories.
 * Gracefully handle situations where CraftBukkit version is mismatched.
 * Added /bec viewinv to view some else's Ender Chest without being able to steal.
 * Updated WorldInventories importer.
 * Better prevention of Ender Chest crafting for players without the required permission
-** It now prevents the player from crafting like the recipe doesn't even exist, instead of disallowing to pick up the item from the result slot.
+  * It now prevents the player from crafting like the recipe doesn't even exist, instead of disallowing to pick up the item from the result slot.
 * Handle one-row inventories with disabled slots correctly.
 * Fixed/improved tab autocompletion.
-** Fixed /enderchest command autocompletion.
-** /enderchest and /betterenderchest and /bec won't autocomplete itself anymore when the user doesn't have the required permission. Spigot users: those commands can(and should) now be removed from {{{spam-exclusions}}} in the bukkit.yml.
-* Added translation support for many messages and for the chest titles. If you want to use color codes, enclose the message in quotes and use the {{{&}}} char.
+  * Fixed /enderchest command autocompletion.
+  * /enderchest and /betterenderchest and /bec won't autocomplete itself anymore when the user doesn't have the required permission. Spigot users: those commands can(and should) now be removed from `spam-exclusions` in the bukkit.yml.
+* Added translation support for many messages and for the chest titles. If you want to use color codes, enclose the message in quotes and use the `&` char.
 
-### 1.2.2 for CraftBukkit 1.5.1-R0.1<small>(March 22, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/21-betterenderchest-v-1-2-2/))</small> 
+### 1.2.2 for CraftBukkit 1.5.1-R0.1<small>(March 22, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/21-betterenderchest-v-1-2-2/))</small> 
 
 * Compability update for Minecraft 1.5.1.
 
-### 1.2.1 for CraftBukkit 1.5.0-R0.1<small>(March 16, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/20-betterenderchest-v-1-2-1/))</small> 
+### 1.2.1 for CraftBukkit 1.5.0-R0.1<small>(March 16, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/20-betterenderchest-v-1-2-1/))</small> 
 
 * Compability update for Minecraft 1.5.0.
 
-### 1.2 for CraftBukkit 1.4.7-R1<small>(March 7, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/19-betterenderchest-v-1-2/))</small> 
+### 1.2 for CraftBukkit 1.4.7-R1<small>(March 7, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/19-betterenderchest-v-1-2/))</small> 
 
 * Fix issues with world names that have uppercase characters.
 * Re-enabled shift-clicking support for chests with disabled slots.
@@ -65,33 +65,33 @@
 * Ender Chests are now also resized when the owner uses the command to open the chest.
 * Slightly changed /bec list output.
 
-### Beta 1.1.4 for CraftBukkit 1.4.7-R0.1<small>(January 18, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/18-betterenderchest-v-1-1-3/))</small> 
+### Beta 1.1.4 for CraftBukkit 1.4.7-R0.1<small>(January 18, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/18-betterenderchest-v-1-1-3/))</small> 
 
 * Updated to Minecraft 1.4.7. 
 * As a tempory workaround, disabled shift-clicking in Ender Chests where some slots are disabled. :((Players where able to shift-click items in disabled slots). I don't have enough time to do a proper fix at the moment, sorry.
 
-### 1.1.3 for CraftBukkit 1.4.6-R0.3<small>(January 11, 2013, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/17-betterenderchest-v-1-1-3/))</small> 
+### 1.1.3 for CraftBukkit 1.4.6-R0.3<small>(January 11, 2013, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/17-betterenderchest-v-1-1-3/))</small> 
 
 * Workaround in the drop ITSELF for when another plugin sets the block type of the BlockBreakEvent to AIR without cancelling the event.
 
-### 1.1.2 for CraftBukkit 1.4.6-R0.1<small>(December 21, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/16-betterenderchest-v-1-1-2/))</small> 
+### 1.1.2 for CraftBukkit 1.4.6-R0.1<small>(December 21, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/16-betterenderchest-v-1-1-2/))</small> 
 
 * Updated to Minecraft 1.4.6.
 * Redid the save and load system.
 
-### Alpha 1.1.1 for Craftbukkit 1.4.5-R0.3<small>(December 15, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/15-betterenderchest-v-1-1-1/))</small> 
+### Alpha 1.1.1 for Craftbukkit 1.4.5-R0.3<small>(December 15, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/15-betterenderchest-v-1-1-1/))</small> 
 
 * This is an alpha build. This is because it's build against an alpha version of CraftBukkit.
 * Instead of the number of rows in the chest, you should now set the number of slots in the chest.
-** Auto-updates config.
+  * Auto-updates config.
 * Updated for CraftBukkit package rename.
 
-### 1.0.3 for Craftbukkit 1.3.2-R3.0<small>(October 31, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/14-betterenderchest-v-1-0-3/))</small> 
+### 1.0.3 for Craftbukkit 1.3.2-R3.0<small>(October 31, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/14-betterenderchest-v-1-0-3/))</small> 
 
 * Fixed a bug with the number of rows in the public chest not automatically updating(thanks [Download](http://dev.bukkit.org/profiles/yoshinatsu/|yoshinatsu]]!).
 * Added very basic command autocompletion support.
 
-### 1.0 for Craftbukkit 1.3.2-R2.0<small>(October 17, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/13-betterenderchest-v-1-0/))</small> 
+### 1.0 for Craftbukkit 1.3.2-R2.0<small>(October 17, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/13-betterenderchest-v-1-0/))</small> 
 * Added importers from MultiInv, WorldInventories and Multiverse-Inventories. Quite experimental.
 * Saving and loading has been reworked to support any meta tag instead of just books and enchantments.
 * Reworked the permissions system. See the permissions page for more details.
@@ -99,29 +99,29 @@
 * Added a /bec reload command to reload the configuration.
 * Plugin now only cancels the block break event(and breaks the Ender Chest by itself) if it's actually needed to prevent the default drop of the Ender Chest. Should increase compability with block logging plugins.
 
-### Beta 0.11 for Craftbukkit 1.3.2-R0.1<small>(September 22, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/12-betterenderchest-beta-v-0-11/))</small> 
+### Beta 0.11 for Craftbukkit 1.3.2-R0.1<small>(September 22, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/12-betterenderchest-beta-v-0-11/))</small> 
 * Players can now have different private Ender Chest sizes based on permission nodes.
 * You can now disable importing from vanilla: set Groups.importingGroup to 'disabled'.
 * Added chest opening and closing sounds.
 
-### Beta 0.10 for Craftbukkit 1.3.2-R0.1<small>(September 12, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/11-betterenderchest-beta-0-10/))</small> 
+### Beta 0.10 for Craftbukkit 1.3.2-R0.1<small>(September 12, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/11-betterenderchest-beta-0-10/))</small> 
 * Added auto-import from vanilla Ender Chests.
 * Added per-worldgroup Ender Chests.
-** All worlds are automatically added to the group default.
-** Only one group can import from vanilla(see the config.yml).
-** You can use the commands to view chests from another world.
-** No conversion from MultiInv and other yet. :(
+  * All worlds are automatically added to the group default.
+  * Only one group can import from vanilla(see the config.yml).
+  * You can use the commands to view chests from another world.
+  * No conversion from MultiInv and other yet. :(
 * Added a save queue which should stop the server getting interrupted when saving.
-** You can now save the chests as fast or as slow as you want.
-** Autosave message is now optional.
+  * You can now save the chests as fast or as slow as you want.
+  * Autosave message is now optional.
 * New config.yml structure.
-** Auto-converts from old config.
+  * Auto-converts from old config.
 * Added a default chest which new players will get.
-** Seperate default chest per world group.
+  * Seperate default chest per world group.
 * Warning message on closing the public chest is now configurable.
-** Set it to ''(two single quotes) to completely disable it.
+  * Set it to ''(two single quotes) to completely disable it.
 
-### Beta 0.9 for Craftbukkit 1.3.1-R2<small>(August 23, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/10-betterenderchest-beta-0-9/))</small> 
+### Beta 0.9 for Craftbukkit 1.3.1-R2<small>(August 23, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/10-betterenderchest-beta-0-9/))</small> 
 * **Fixed an important bug which could corrupt Ender Chests with enchanted tools(thanks JeremyZh!)**
 * First beta version!
 * Books with text are now supported.
@@ -129,58 +129,58 @@
 * Added a warning when no chest directory is found.
 * /betterenderchest deleteinv and swapinv aren't blocked anymore when someone is viewing the chest.
 
-### Alpha 0.8 for Craftbukkit 1.3.1-R1<small>(August 9, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/9-betterenderchest-alpha-0-8/))</small> 
+### Alpha 0.8 for Craftbukkit 1.3.1-R1<small>(August 9, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/9-betterenderchest-alpha-0-8/))</small> 
 * Updated for Minecraft 1.3.1.
 * Removed configuration option to set the chest id, is now always the Ender Chest.
 * Print full stack trace when something goes wrong during saving/loading.
-* New command: /betterenderchest give //playername item amount damage-value//. Works even when the player is offline.
+* New command: /betterenderchest give *playername item amount damage-value*. Works even when the player is offline.
 * Don't unload inventories while the owner is offline, but someone else is viewing the inventory.
 * Because the contents of Book and Quill and Written Book are not saved(no API to get the contents yet), the plugin now prevents you from placing them in the Ender Chest.
 
-### Alpha 0.7 for Craftbukkit 1.2.5-R4 <small>(June 30, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/8-betterenderchest-alpha-0-7/))</small>
-* New command: /betterenderchest deletinv //playername//.
+### Alpha 0.7 for Craftbukkit 1.2.5-R4 <small>(June 30, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/8-betterenderchest-alpha-0-7/))</small>
+* New command: /betterenderchest deletinv *playername*.
 * **Important bugfix:** Fixed the number of rows resetting in the private chest.
 * Fixed tiny bug when importing config from Ender Chest Alpha 0.1
-** Before fix it would output "The number of rows in the private chest was 0.
+  * Before fix it would output "The number of rows in the private chest was 0.
 Changed it to 3.". This message was harmless.
 
-### Alpha 0.6 for Craftbukkit 1.2.5-R4 <small>(June 21, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/7-betterenderchest-alpha-0-6/))</small>
+### Alpha 0.6 for Craftbukkit 1.2.5-R4 <small>(June 21, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/7-betterenderchest-alpha-0-6/))</small>
 * Added three commands: /betterenderchest openinv, /betterenderchest swapinv and /betterenderchest list.
 * /bec is a short alias for /betterenderchest.
 * Saves a case-correct username along with the chest if it is found.
-** It is found when the player has been online when the chest was loaded.
+  * It is found when the player has been online when the chest was loaded.
 * Show the warning message about public chests when the player closes the chest, instead of when he/she opens it.
 * The autosave function now unloads chests of players that aren't online.
-** Inventories already got unloaded when the player quit, but if an inventory was opened when the player was offline(group chests), the inventory would stay in memory.
+  * Inventories already got unloaded when the player quit, but if an inventory was opened when the player was offline(group chests), the inventory would stay in memory.
 * EYE_OF_ENDER and ENDER_PEARL have been added as drop options, so that chests can now drop an Eye of Ender/Ender Pearl without the obsidian.
 * When a player creates a private chest using Lockette, the public chest would appear when he/she placed the sign(only for Lockette because that plugin uses right-click, LWC uses left-click).
 * In the default config, the number of rows in the Ender chest is now 3 instead of 0, so that the plugin doesn't output 'Corrected it to 3' when generating it's config file.
 
-### Alpha 0.5 for Craftbukkit 1.2.5-R4 <small>(June 14, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/6-betterenderchest-alpha-0-5/))</small>
-* You can set the drops of the chest(nothing(NOTHING), itself(ITSELF), 8 obsidian(OBSIDIAN), with a Eye of Ender(OBSIDIAN_WITH_EYE_OF_ENDER), or with a Ender pearl(OBSIDIAN_WITH_ENDER_PEARL) )
-** Separate config node for with and without Silk Touch
+### Alpha 0.5 for Craftbukkit 1.2.5-R4 <small>(June 14, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/6-betterenderchest-alpha-0-5/))</small>
+* You can set the drops of the chest (nothing (NOTHING), itself (ITSELF), 8 obsidian (OBSIDIAN), with a Eye of Ender (OBSIDIAN_WITH_EYE_OF_ENDER), or with a Ender pearl (OBSIDIAN_WITH_ENDER_PEARL) )
+  * Separate config node for with and without Silk Touch
 * You don't need to have installed Lockette or LWC anymore to use this plugin. Some of the features will now also work without those plugins.
 
-### Alpha 0.4 for Craftbukkit 1.2.5-R4 <small>(June 12, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/5-betterenderchest-alpha-0-4/))</small>
+### Alpha 0.4 for Craftbukkit 1.2.5-R4 <small>(June 12, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/5-betterenderchest-alpha-0-4/))</small>
 * New config nodes - old ones will be converted.
-* Public Ender Chests! Now that [Download](http://twitter.com/jeb_/status/212517695487344640|jeb_ will remove]] them, this plugin adds them back.
-** Can be switched off in config.
-** Can have a different number of rows than the private chests.
-** Separate permission nodes.
+* Public Ender Chests! Now that [jeb_ will remove](http://twitter.com/jeb_/status/212517695487344640) them, this plugin adds them back.
+  * Can be switched off in config.
+  * Can have a different number of rows than the private chests.
+  * Separate permission nodes.
 
-### Alpha 0.3 for Craftbukkit 1.2.5-R4 <small>(June 10, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/3-betterenderchest-alpha-0-3/))</small>
+### Alpha 0.3 for Craftbukkit 1.2.5-R4 <small>(June 10, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/3-betterenderchest-alpha-0-3/))</small>
 * Renamed plugin to BetterEnderChest.
 * Fixed loading of chest with more rows than 3.
 * Added permission node betterenderchest.use. Set usePermissions to true in the config file to use it.
 
-### Alpha 0.2 for Craftbukkit 1.2.5-R3 <small>(June 05, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/2-ender-chest-alpha-0-2/))</small>
+### Alpha 0.2 for Craftbukkit 1.2.5-R3 <small>(June 05, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/2-ender-chest-alpha-0-2/))</small>
 * Added LWC support.
 * To make the Ender Chest not too overpowered, you can now decrease the amount of rows in the chest.
-** You could also increase it, but if you set the number of rows higher than 6, you will get glitches like [Download](http://dev.bukkit.org/server-mods/ender-chest/images/1-too-many-rows/|this..]]
+  * You could also increase it, but if you set the number of rows higher than 6, you will get glitches like [this..](http://dev.bukkit.org/bukkit-plugins/ender-chest/images/1-too-many-rows/)
 * **Warning:** the plugin still says it's 0.1.
 * **Warning:** at this time, the name of the plugin was simply 'Ender Chest'.
 
-### Alpha 0.1 for Craftbukkit 1.2.5-R3 <small>(June 02, 2012, [Download](http://dev.bukkit.org/server-mods/ender-chest/files/1-ender-chest-alpha-0-1/))</small>
+### Alpha 0.1 for Craftbukkit 1.2.5-R3 <small>(June 02, 2012, [Download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/1-ender-chest-alpha-0-1/))</small>
 * Initial release.
-* The only thing it did was making Lockette-protected 'Ender Chests'(you had to choose another block id, because the Ender Chest did not exist at that time) private.
+* The only thing it did was making Lockette-protected 'Ender Chests' (you had to choose another block id, because the Ender Chest did not exist at that time) private.
 * **Warning:** at this time, the name of the plugin was simply 'Ender Chest'.
