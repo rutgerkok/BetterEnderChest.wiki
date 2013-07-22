@@ -40,10 +40,10 @@ Features:
 <a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a><br>
 <a href="/rutgerkok/BetterEnderChest/wiki/Permissions">Permissions</a><br>
 <a href="/rutgerkok/BetterEnderChest/wiki/FAQ">Frequently asked questions</a><br>
-Lockette guide<br>
-LWC guide<br>
-Multiworld guide<br>
-Translations<br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Lockette-guide">Lockette guide</a><br>
+<a href="/rutgerkok/BetterEnderChest/wiki/LWC-guide">LWC guide</a><br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Multiworld-guide">Multiworld guide</a><br>
+<a href="/rutgerkok/BetterEnderChest/wiki/Translations">Translations</a><br>
     </td>
     <td>
 <a href="/rutgerkok/BetterEnderChest">Source code</a><br>
