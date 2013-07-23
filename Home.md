@@ -33,21 +33,27 @@ Features:
     </td>
   </tr>
   <tr>
-    <td>
-<a href="/rutgerkok/BetterEnderChest/wiki/Installation">Installation</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/Changelog">Changelog</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/Commands">Commands</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/Permissions">Permissions</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/FAQ">Frequently asked questions</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/Lockette-guide">Lockette guide</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/LWC-guide">LWC guide</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/Multiworld-guide">Multiworld guide</a><br>
-<a href="/rutgerkok/BetterEnderChest/wiki/Translations">Translations</a><br>
-    </td>
-    <td>
+    <td colspan="2">
+<font size="5">
+<a href="/rutgerkok/BetterEnderChest/wiki/Installation">Installation</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="4">
+<a href="/rutgerkok/BetterEnderChest/wiki/Changelog">Changelog</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="6">
+<a href="/rutgerkok/BetterEnderChest/wiki/Commands">Commands</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="5">
+<a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="/rutgerkok/BetterEnderChest/wiki/Permissions">Permissions</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="6">
+<a href="/rutgerkok/BetterEnderChest/wiki/FAQ">Frequently asked questions</a>&nbsp;&nbsp;
+</font><font size="3">
+<a href="/rutgerkok/BetterEnderChest/wiki/Lockette-guide">Lockette guide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="/rutgerkok/BetterEnderChest/wiki/LWC-guide">LWC guide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="4">
+<a href="/rutgerkok/BetterEnderChest/wiki/Multiworld-guide">Multiworld guide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="/rutgerkok/BetterEnderChest/wiki/Translations">Translations</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="/rutgerkok/BetterEnderChest">Source code</a><br>
 <a href="http://minecraft-mp.com/plugin/betterenderchest/">Servers</a>
+</font>
     </td>
   </tr>
 </table>
