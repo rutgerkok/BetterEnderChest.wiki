@@ -7,23 +7,27 @@ BetterEnderChest wiki
   <tr>
     <td>
 <p>
-BetterEnderChest is a CraftBukkit plugin that makes Ender Chests secure and configurable. Disable the Ender Chest for certain players, while giving others more rows. Let your players protect their Ender Chest with Lockette and LWC, and let them share their chest to their friends in the same way they are already doing that with normal chests. Give some players access to the `/enderchest` command to open their chest from anywhere. Give your mods the ability ot open anyone's Ender Chest. Ender Chests can be separated between world groups, so that the plugin is also usable on servers with separated inventories.
-</p><p>
+BetterEnderChest is a CraftBukkit plugin that makes Ender Chests secure and configurable. Disable the Ender Chest for certain players, while giving others more rows. Let your players protect their Ender Chest with Lockette and LWC, and let them share their chest to their friends in the same way they are already doing that with normal chests. Give some players access to the <code>/enderchest</code> command to open their chest from anywhere. Give your mods the ability ot open anyone's Ender Chest. Ender Chests can be separated between world groups, so that the plugin is also usable on servers with separated inventories.
+</p><h4>
 Features:
-</p><ul>
+</h4><ul>
 <li>Lockette and LWC integration</li>
 <li>Public Ender Chest</li>
 <li>Commands</li>
 <li>Chest customization</li>
 <li>Multiworld support - separated Ender Chests between worlds</li>
 <li>Default Ender Chest for new players</li>
-</ul>
+</ul><p>
+<a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/#w-features">
+  <span class="octicon octicon-arrow-right"></span> Read more
+</a>
+</p>
     </td>
     <td valign="top">
 <img src="http://dev.bukkit.org/media/images/47/252/BetterEnderChestSmall.png"> <br>
 <a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/files/31-better-ender-chest-v2-0-8/" class="button blue">
   <span class="octicon octicon-arrow-down"></span> Download 2.0.8
-</a> <br>
+</a> <br><br>
 <a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/">
   <span class="octicon octicon-arrow-right"></span> View on BukkitDev
 </a> <br>
@@ -48,11 +52,14 @@ Features:
 </font><font size="3">
 <a href="/rutgerkok/BetterEnderChest/wiki/Lockette-guide">Lockette guide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="/rutgerkok/BetterEnderChest/wiki/LWC-guide">LWC guide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</font><font size="4">
+</font><font size="5">
 <a href="/rutgerkok/BetterEnderChest/wiki/Multiworld-guide">Multiworld guide</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="3">
+<a href="http://minecraft-mp.com/plugin/betterenderchest/">Servers</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="4">
+<a href="/rutgerkok/BetterEnderChest">Source code</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</font><font size="5">
 <a href="/rutgerkok/BetterEnderChest/wiki/Translations">Translations</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="/rutgerkok/BetterEnderChest">Source code</a><br>
-<a href="http://minecraft-mp.com/plugin/betterenderchest/">Servers</a>
 </font>
     </td>
   </tr>
