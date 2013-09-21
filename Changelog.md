@@ -1,3 +1,6 @@
+### 2.0.9 for CraftBukkit 1.6.4-R0.1 <small>(September 21, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/32-better-ender-chest-v2-0-9/))</small> 
+* Updated to Minecraft 1.6.4.
+
 ### 2.0.8 for CraftBukkit 1.6.2-R0.1 <small>(July 9, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/31-better-ender-chest-v2-0-8/))</small> 
 * Updated to Minecraft 1.6.2.
 
