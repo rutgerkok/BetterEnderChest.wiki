@@ -9,11 +9,11 @@ BetterEnderChest:
   dropCreative: NOTHING
   enderChestCompabilityMode: false
   showDebugMessages: false
+  lockChestsOnError: true
 AutoSave:
   autoSaveIntervalSeconds: 300
   saveTickIntervalTicks: 10
   chestsPerSaveTick: 3
-  showAutoSaveMessage: false
 PrivateEnderChest:
   rankUpgrades: 2
   defaultSlots: 27
@@ -23,6 +23,13 @@ PublicEnderChest:
   showOnOpeningUnprotectedChest: false
   showOnUsingCommand: false
   defaultSlots: 27
+Database:
+  enabled: false
+  host: localhost
+  port: 3306
+  databaseName: minecraft
+  username: root
+  password: ''
 Groups:
   default:
   - world_nether
@@ -104,8 +111,19 @@ If this is set to **false**, the Ender Chest of the player will be opened when `
 ### PublicEnderChest.defaultSlots
 The number of slots for the public Ender Chest. Works like the PrivateEnderChest.defaultSlots.
 
+### Database
+If `enabled` is set to true, BetterEnderChest will try to connect to the specified MySQL database. If you already have some chests saved as flatfile, set the importer for all groups (see below) to `betterenderchest-flatfilenbt`.
+
 ### Imports
-For each group (see below) you can specify from which source it can import. Valid sources are `vanilla`, `none`, `multiinv`, `multiverse-inventories` and `worldinventories`. When you are importing from another plugin, the group name must match the group name of that plugin (names are case-insensitive). If you are using `vanilla`, only one group should import from vanilla, otherwise *items will be duplicated*.
+For each group (see below) you can specify from which source it can import. Valid sources are `vanilla`, `none`, `multiinv`, `multiverse-inventories`, `worldinventories`, `betterenderchest-flatfilenbt` and `betterenderchest-mysqlnbt`.
+
+`none` is used to start with empty chests, even if players had already put items in their Ender Chests before installing this plugin.
+
+`vanilla` will import the chest contents from the player data files. Only one group should import from vanilla, otherwise *items will be duplicated*. You can use `none` for the other groups.
+
+`multiinv`, `multiverse-inventories` and `worldinventories` are used to import from that plugin. The group name in BetterEnderChest must match the group name of that plugin (names are case-insensitive).
+
+The importer `betterenderchest-flatfilenbt` is useful when migrating from flatfile to MySQL. Make sure that the group names are the same as the group names you used when you were using flatfile. `betterenderchest-mysqlnbt` is for the opposite situation.
 
 See the [[multiworld guide]] for an extensive tutorial about world groups.
 
