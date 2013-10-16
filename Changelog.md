@@ -1,3 +1,9 @@
+### Beta 2.1.0 for CraftBukkit 1.6.4-R0.1 <small>(October 16, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/33-better-ender-chest-v2-1-0/))</small> 
+* Chests do not get resaved anymore when there are no changes made since the last autosave. 
+* Implemented MySQL support. Flatfile is still the default saving method. 
+* Added importer for flatfile to MySQL.(`betterenderchest-flatfilenbt`) 
+* Added converter for MySQL to flatfile. (`betterenderchest-mysqlnbt`)
+
 ### 2.0.9 for CraftBukkit 1.6.4-R0.1 <small>(September 21, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/32-better-ender-chest-v2-0-9/))</small> 
 * Updated to Minecraft 1.6.4.
 
