@@ -25,8 +25,8 @@ Features:
     </td>
     <td valign="top">
 <img src="http://dev.bukkit.org/media/images/47/252/BetterEnderChestSmall.png"> <br>
-<a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/files/33-better-ender-chest-v2-1-0/" class="button blue">
-  <span class="octicon octicon-arrow-down"></span> Download 2.1.0
+<a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/files/" class="button blue">
+  <span class="octicon octicon-arrow-down"></span> Download
 </a> <br><br>
 <a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/">
   <span class="octicon octicon-arrow-right"></span> View on BukkitDev
