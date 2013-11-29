@@ -1,4 +1,4 @@
-****Of course, you can just drop the plugin in the plugins folder, but if you want to use it's features, you'll need to kno how!
+Of course, you can just drop the plugin in the plugins folder, but if you want to use it's features, you'll need to know how!
 
 Place the jar file in the plugins folder and (re)start the server. There will be a config.yml in `plugins/BetterEnderChest`.
 
