@@ -1,6 +1,12 @@
+### 2.1.2 for CraftBukkit 1.7.2-R0.1 <small>(December 1, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/35-better-ender-chest-beta-v2-1-2/))</small>
+* Updated to CraftBukkit 1.7.2.
+* Added support for MyWorlds.
+* Added /ec alias for /enderchest.
+* Added setting for automatic group management, enabled by default for new configs.
+
 ### 2.1.1 for CraftBukkit 1.6.4-R0.1 <small>(October 23, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/34-better-ender-chest-v2-1-1/))</small>
-* Fixed players being able to break Ender Chests in WorldGuard regions when the {{{chestDrop}}} was set to `ITSELF`, `NOTHING`, `ENDER_PEARL` or `EYE_OF_ENDER` (other drops worked fine).
-* Fixed the importer for the default world group not being {{{vanilla}}} in new configs.
+* Fixed players being able to break Ender Chests in WorldGuard regions when the `chestDrop` was set to `ITSELF`, `NOTHING`, `ENDER_PEARL` or `EYE_OF_ENDER` (other drops worked fine).
+* Fixed the importer for the default world group not being `vanilla` in new configs.
 * Fixed a crash when the default world group was removed from the config file and there where worlds not assigned to any other group.
 
 ### Beta 2.1.0 for CraftBukkit 1.6.4-R0.1 <small>(October 16, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/33-better-ender-chest-v2-1-0/))</small> 
