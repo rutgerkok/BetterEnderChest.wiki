@@ -7,9 +7,10 @@ BetterEnderChest:
   drop: OBSIDIAN
   dropSilkTouch: ITSELF
   dropCreative: NOTHING
-  enderChestCompabilityMode: false
+  enderChestCompatibilityMode: true
   showDebugMessages: false
   lockChestsOnError: true
+  manualWorldgroupManagement: false
 AutoSave:
   autoSaveIntervalSeconds: 300
   saveTickIntervalTicks: 10
@@ -30,13 +31,6 @@ Database:
   databaseName: minecraft
   username: root
   password: ''
-Groups:
-  default:
-  - world_nether
-  - world
-  - world_the_end
-Imports:
-  default: vanilla
 ```
 
 ### BetterEnderChest.language
@@ -62,11 +56,19 @@ Allows you to change the drop of the Ender Chest when it is mined using a tool e
 ### BetterEnderChest.dropCreative
 Allows you to change the drop of the Ender Chest when a player in creative mode destroys it. You can use the same values as for BetterEnderChest.drop.
 
-### BetterEnderChest.enderChestCompabilityMode
+### BetterEnderChest.enderChestCompatibilityMode
 When another plugin shows the standard Ender Chest to a player, BetterEnderChest will close that inventory and show it's own, correct, inventory instead. This setting won't help if other plugins are changing the standard Ender Chest. Plugin developers, click the Source link at the top of this page, I have put some instructions there on how to get the BetterEnderChest inventory.
 
 ### BetterEnderChest.showDebugMessages
 Shows debug messages when an Ender Chest doesn't save or load. Most of the time this is harmless (in example an Ender Chest cannot be loaded because the user has never opened his/her Ender Chest before). If you want to help me debugging something, please turn this on.
+
+### BetterEnderChest.lockChestsOnError
+This will disable all Ender Chests when a chest fails to load or save. Most of the time, there is a serious problem going on when reads and writes are failing. However, when you want to force BetterEnderChest to continue loading and saving chests, you can do so by setting this to `false`.
+
+### <span id="manual-world-group-management">BetterEnderChest.manualWorldgroupManagement</span>
+By default, BetterEnderChest will make sure that it follows your MultiInv/Multiverse-Inventories/MyWorlds inventory settings: when inventories are separated between worlds, the Ender Chests will be separate too. BetterEnderChest will also convert the Ender Chests automatically from the various formats of those plugins to its own format.
+
+You can disable this, if you want. This allows for some interesting possibilities, like sharing Ender Chest inventories between different world groups and even servers, so that players can transport items. See the[[multiworld guide]] for more information
 
 ### AutoSave.autoSaveIntervalSeconds
 During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. This settings controls the frequency of the autosave. The autosave queue unloads the unused inventories, so make sure there are still frequent autosaves. Recommend: 3-15 minutes = 180-900 seconds.
@@ -115,19 +117,23 @@ The number of slots for the public Ender Chest. Works like the PrivateEnderChest
 If `enabled` is set to true, BetterEnderChest will try to connect to the specified MySQL database. If you already have some chests saved as flatfile, set the importer for all groups (see below) to `betterenderchest-flatfilenbt`.
 
 ### Imports
-For each group (see below) you can specify from which source it can import. Valid sources are `vanilla`, `none`, `multiinv`, `multiverse-inventories`, `worldinventories`, `betterenderchest-flatfilenbt` and `betterenderchest-mysqlnbt`.
+Normally, this section won't event exist. You need to set [BetterEnderChest.manualWorldGroupManagement](#manual-world-group-management) to `true` first. After you have done that, this section will appear after the first server restart or plugin reload (`/bec reload`).
+
+For each group (see below) you can specify from which source it can import. Valid sources are `vanilla`, `none`, `multiinv`, `multiverse-inventories`, `worldinventories`, `my-worlds` `betterenderchest-flatfilenbt` and `betterenderchest-mysqlnbt`.
 
 `none` is used to start with empty chests, even if players had already put items in their Ender Chests before installing this plugin.
 
 `vanilla` will import the chest contents from the player data files. Only one group should import from vanilla, otherwise *items will be duplicated*. You can use `none` for the other groups.
 
-`multiinv`, `multiverse-inventories` and `worldinventories` are used to import from that plugin. The group name in BetterEnderChest must match the group name of that plugin (names are case-insensitive).
-
-The importer `betterenderchest-flatfilenbt` is useful when migrating from flatfile to MySQL. Make sure that the group names are the same as the group names you used when you were using flatfile. `betterenderchest-mysqlnbt` is for the opposite situation.
+`multiinv`, `multiverse-inventories`, `my-worlds` and `worldinventories` are used to import from that plugin. The group name in BetterEnderChest must match the group name of that plugin (names are case-insensitive).
 
 See the [[multiworld guide]] for an extensive tutorial about world groups.
 
-### Groups
+The importer `betterenderchest-flatfilenbt` is useful when migrating from flatfile to MySQL: it will automatically import chests from the files if no chest is found in the database. Make sure that the group names are the same as the group names you used when you were using flatfile. `betterenderchest-mysqlnbt` is for the opposite situation.
+
+###<span id="groups">Groups</id>
+Normally, this section won't event exist. You need to set [BetterEnderChest.manualWorldGroupManagement](#manual-world-group-management) to `true` first. After you have done that, this section will appear after the first server restart or plugin reload (`/bec reload`).
+
 Here you can seperate the Ender Chest between worlds. Worlds in the same group have the same Ender Chest inventories, worlds in different groups have different Ender Chest inventories. You can't have multiple groups with the same name, and you can't have the same world in two or more groups. Missing worlds are automatically added to the group default. Every name will automatically be converted to lowercase.
 
 See the [[multiworld guide]] for an extensive tutorial about world groups.
