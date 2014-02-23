@@ -1,4 +1,8 @@
-### 2.1.2 for CraftBukkit 1.7.2-R0.1 <small>(December 1, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/35-better-ender-chest-beta-v2-1-2/))</small>
+### 2.1.3 for CraftBukkit 1.7.2-R0.3 <small>(February 23, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/36-better-ender-chest-v2-1-3/))</small>
+* Fixed a bug in SQL saving that made some chests only save and unload when the server stopped. 
+* When `BetterEnderChest.showDebugMessages` is enabled, more messages are shown when in SQL mode.
+
+### 2.1.2 for CraftBukkit 1.7.2-R0.1 <small>(December 1, 2013, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/35-better-ender-chest-v2-1-2/))</small>
 * Updated to CraftBukkit 1.7.2.
 * Added support for MyWorlds.
 * Added /ec alias for /enderchest.
