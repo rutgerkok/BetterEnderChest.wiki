@@ -1,3 +1,9 @@
+### 2.1.4 for CraftBukkit 1.7.2-R0.3 <small>(March 10, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/37-better-ender-chest-v2-1-4/))</small>
+* Improved performance for larger servers when determining which chests should be saved.
+* Fixed spelling in the config.yml.
+* Improved `/bec reload`: every setting in the config.yml should now be reloaded correctly, even database connection settings.
+* Improved error reporting: the original error is now reprinted every time a chest is opened, so that admins don't need to search through the log files for an error.
+
 ### 2.1.3 for CraftBukkit 1.7.2-R0.3 <small>(February 23, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/36-better-ender-chest-v2-1-3/))</small>
 * Fixed a bug in SQL saving that made some chests only save and unload when the server stopped. 
 * When `BetterEnderChest.showDebugMessages` is enabled, more messages are shown when in SQL mode.
