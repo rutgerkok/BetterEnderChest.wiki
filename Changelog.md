@@ -1,3 +1,6 @@
+### 2.1.5 for CraftBukkit 1.7.5-R0.1 <small>(March 23, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/38-better-ender-chest-v2-1-5/))</small>
+* Updated to be compatible with Minecraft 1.7.5.
+
 ### 2.1.4 for CraftBukkit 1.7.2-R0.3 <small>(March 10, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/37-better-ender-chest-v2-1-4/))</small>
 * Improved performance for larger servers when determining which chests should be saved.
 * Fixed spelling in the config.yml.
