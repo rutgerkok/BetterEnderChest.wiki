@@ -45,6 +45,7 @@ Features:
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a></li>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Permissions">Permissions</a></li>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/FAQ">Frequently asked questions</a></li>
+<li><a href="/rutgerkok/BetterEnderChest/wiki/UUID-conversion">UUID conversion</a></li>
 </ul>
     </td>
     <td>
