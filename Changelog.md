@@ -1,3 +1,10 @@
+### 2.2.0 for CraftBukkit 1.7.8-R0.1 <small>(April 13, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/39-better-ender-chest-v2-2-0/))</small>
+* Updated to be compatible with Minecraft 1.7.8.
+* Now using UUIDs instead of names for chest files.
+* Added a conversion process for all old chest files.
+* Fixed a ConcurrentModificationException in the MySQL chest unload task.
+* The MySQL database format now uses JSON to store the contents of the chest.
+
 ### 2.1.5 for CraftBukkit 1.7.5-R0.1 <small>(March 23, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/38-better-ender-chest-v2-1-5/))</small>
 * Updated to be compatible with Minecraft 1.7.5.
 
