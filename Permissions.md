@@ -1,4 +1,4 @@
-The current (version 2.0) structure of the permissions is as follows:
+The current (version 2.0 to 2.2) structure of the permissions is as follows:
 
 ```
 betterenderchest
