@@ -1,3 +1,9 @@
+### 2.2.1 for CraftBukkit 1.7.8-R0.1 <small>(April 15, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/41-better-ender-chest-v2-2-1/))</small>
+* Added an option to not use UUIDs to the config.yml (so that BetterEnderChest won't make network connections to api.mojang.com) 
+* Updated the UUID conversion to use the new Mojang API, as the old API is now rate limited to 500 names. 
+* When, as part of the UUID conversion process, file renaming fails, BetterEnderChest now tries to copy the file and delete the old one. 
+* Fixed UUID conversion of chests of users with Capitals in their name on case sensitive file systems (Linux, Mac).
+
 ### 2.2.0 for CraftBukkit 1.7.8-R0.1 <small>(April 13, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/39-better-ender-chest-v2-2-0/))</small>
 * Updated to be compatible with Minecraft 1.7.8.
 * Now using UUIDs instead of names for chest files.
