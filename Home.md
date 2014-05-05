@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <th colspan="3">
+    <th colspan="2">
 BetterEnderChest wiki
     </th>
   </tr>
@@ -22,18 +22,6 @@ Features:
   <span class="octicon octicon-arrow-right"></span> Read more
 </a>
 </p>
-    </td>
-    <td valign="top">
-<img src="http://dev.bukkit.org/media/images/47/252/BetterEnderChestSmall.png"> <br>
-<a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/files/" class="button blue">
-  <span class="octicon octicon-arrow-down"></span> Download
-</a> <br><br>
-<a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/">
-  <span class="octicon octicon-arrow-right"></span> View on BukkitDev
-</a> <br>
-<a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/create-ticket/">
-  <span class="octicon octicon-arrow-right"></span> Report a bug
-</a>
     </td>
   </tr>
   <tr>
@@ -58,7 +46,6 @@ Features:
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Translations">Translations</a></li>
 </ul>
     </td>
-    <td></td>
   </tr>
 
 </table>
