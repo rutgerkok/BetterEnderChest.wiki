@@ -2,8 +2,9 @@ The config file is located in `plugins/BetterEnderChest/config.yml`. The default
 
 ```yaml
 BetterEnderChest:
+  lastModifiedByVersion: 2.2.3
   language: en
-  saveFolderLocation: PLUGIN_FOLDER
+  useUUIDs: true
   drop: OBSIDIAN
   dropSilkTouch: ITSELF
   dropCreative: NOTHING
@@ -33,11 +34,16 @@ Database:
   password: ''
 ```
 
+### BetterEnderChest.lastModifiedByVersion
+Currently used for debugging purposes, so that people can be sure they actually have the correct version of BetterEnderChest installed. May be used in the future for other purposes, for example to make sure people aren't accidentally downgrading BetterEnderChest.
+
 ### BetterEnderChest.language
 Which language file to use. For example, `en` will make BetterEnderChest read `translations-en.yml` and `nl` will make BetterEnderChest read `translations-nl.yml`.
 
-### BetterEnderChest.saveFolderLocation
-Set this to **SERVER_ROOT** to save the Ender Chest inventories in `/path/to/your/server/chests`, and set it to **PLUGIN_FOLDER** to save it to `path/to/your/server/plugins/BetterEnderChest/chests`. Names are case-sensitive. Every time you change this, **you must manually move the chests around.**
+### BetterEnderChest.useUUIDs
+Set this to `false` to save chest files by player names instead of UUIDs. When set to false, BetterEnderChest won't make calls to `api.mojang.com`.
+
+Setting this to `false` is discouraged, as it serves only to support offline mode, or to punish players for changing their name. The only reason it's here, is that the BukkitDev guidelines require plugins to have an option to disable all network access. There is no conversion available between names and UUIDs.
 
 ### BetterEnderChest.drop
 Allows you to change the drop of the Ender Chest. Names are case-sensitive. Possible values:
