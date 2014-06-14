@@ -1,3 +1,10 @@
+### 2.2.2 for CraftBukkit 1.7.9-R0.1 <small>(April 23, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/42-better-ender-chest-v2-2-2/))</small>
+
+* When the database connection is lost, the plugin will now attempt to reconnect. When the reconnect fails, it won't try again to reconnect until the admin instructs the plugin to do so. 
+* Fixed NullPointerException in the MySQL UUID converter when no database connection could be made at startup. 
+* Fixed problems with chests not saving when not using UUIDs. 
+* Updated to latest UUIDFetcher, which has rate limiting included to not stress Mojang's servers too much. 
+
 ### 2.2.1 for CraftBukkit 1.7.8-R0.1 <small>(April 15, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/41-better-ender-chest-v2-2-1/))</small>
 * Added an option to not use UUIDs to the config.yml (so that BetterEnderChest won't make network connections to api.mojang.com) 
 * Updated the UUID conversion to use the new Mojang API, as the old API is now rate limited to 500 names. 
