@@ -1,3 +1,8 @@
+### 2.2.3 for CraftBukkit 1.7.9-R0.1 <small>(June 14, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/43-better-ender-chest-v2-2-3/))</small>
+
+* Rewrote JSON parser (used for loading items from the database) to use JSONSimple instead of Mojang's parser, which has some annoying bugs. 
+* Account for null stacks in MultiInv importer.
+
 ### 2.2.2 for CraftBukkit 1.7.9-R0.1 <small>(April 23, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/42-better-ender-chest-v2-2-2/))</small>
 
 * When the database connection is lost, the plugin will now attempt to reconnect. When the reconnect fails, it won't try again to reconnect until the admin instructs the plugin to do so. 
