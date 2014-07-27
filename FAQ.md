@@ -28,4 +28,4 @@ There are also some downsides. The original implementation saved all chests at o
 Still, I think that it is worth it.
 
 ### What are the upcoming features? Can you add this?
-I don't have any features planned at the moment, but feel free to request them.
+2.3 will most likely contain an option to save and unload chests on logout, and to convert all chests at once. Feel free to request other features at BukkitDev.
