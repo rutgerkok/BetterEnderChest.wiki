@@ -118,7 +118,7 @@ The number of slots for the public Ender Chest. Works like the PrivateEnderChest
 If `enabled` is set to true, BetterEnderChest will try to connect to the specified MySQL database. If you already have some chests saved as flatfile, set the importer for all groups (see below) to `betterenderchest-flatfilenbt`.
 
 ### Imports
-Normally, this section won't event exist. You need to set [BetterEnderChest.manualWorldGroupManagement](#manual-world-group-management) to `true` first. After you have done that, this section will appear after the first server restart or plugin reload (`/bec reload`).
+Normally, this section won't event exist. You need to set [BetterEnderChest.manualWorldGroupManagement](#betterenderchestmanualworldgroupmanagement) to `true` first. After you have done that, this section will appear after the first server restart or plugin reload (`/bec reload`).
 
 For each group (see below) you can specify from which source it can import. Valid sources are `vanilla`, `none`, `multiinv`, `multiverse-inventories`, `worldinventories`, `my-worlds` `betterenderchest-flatfilenbt` and `betterenderchest-mysqlnbt`.
 
