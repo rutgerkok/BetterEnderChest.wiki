@@ -74,21 +74,16 @@ This will disable all Ender Chests when a chest fails to load or save. Most of t
 ### <span id="manual-world-group-management">BetterEnderChest.manualWorldgroupManagement</span>
 By default, BetterEnderChest will make sure that it follows your MultiInv/Multiverse-Inventories/MyWorlds inventory settings: when inventories are separated between worlds, the Ender Chests will be separate too. BetterEnderChest will also convert the Ender Chests automatically from the various formats of those plugins to its own format.
 
-You can disable this, if you want. This allows for some interesting possibilities, like sharing Ender Chest inventories between different world groups and even servers, so that players can transport items. See the[[multiworld guide]] for more information
+You can disable this, if you want. This allows for some interesting possibilities, like sharing Ender Chest inventories between different world groups and even servers, so that players can transport items. See the [[multiworld guide]] for more information
 
 ### AutoSave.autoSaveIntervalSeconds
-During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. This settings controls the frequency of the autosave. The autosave queue unloads the unused inventories, so make sure there are still frequent autosaves. Recommend: 3-15 minutes = 180-900 seconds.
+During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. This settings controls the frequency of the autosave. The autosave queue unloads the unused inventories, so make sure there are still frequent autosaves. For server networks it is recommend to set this to a low value, like 2 seconds. Chests are only saved when there are actually changes made to the chest, so this shouldn't cause lag.
 
 ### AutoSave.saveTickIntervalTicks
 During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. After that, there is a frequent saveTick that saves some Ender Chests, and unloads them if necessary. This setting controls how often the saveTick is executed. There are normally 20 ticks in a second.
 
 ### AutoSave.chestsPerSaveTick
 During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. After that, there is a frequent saveTick that saves some Ender Chests, and unloads them if necessary. This settings controls the amount of chests that get saved during the saveTick.
-
-### AutoSave.autoSaveMessage
-Set this to **true** to show a message when the plugin adds the chests to the autosave queue. Can be useful to test lag on your server. 
-
-Set this to **false** to disable the message.
 
 ### PrivateEnderChest.rankUpgrades
 The number of upgrades that are available. More permission checks have to be done when this made higher, so don't make this higher than necesarry.
