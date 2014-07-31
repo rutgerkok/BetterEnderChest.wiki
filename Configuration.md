@@ -133,7 +133,7 @@ See the [[multiworld guide]] for an extensive tutorial about world groups.
 The importer `betterenderchest-flatfilenbt` is useful when migrating from flatfile to MySQL: it will automatically import chests from the files if no chest is found in the database. Make sure that the group names are the same as the group names you used when you were using flatfile. `betterenderchest-mysqlnbt` is for the opposite situation.
 
 ###<span id="groups">Groups</id>
-Normally, this section won't event exist. You need to set [BetterEnderChest.manualWorldGroupManagement](#manual-world-group-management) to `true` first. After you have done that, this section will appear after the first server restart or plugin reload (`/bec reload`).
+Normally, this section won't event exist. You need to set [BetterEnderChest.manualWorldGroupManagement](#betterenderchestmanualworldgroupmanagement) to `true` first. After you have done that, this section will appear after the first server restart or plugin reload (`/bec reload`).
 
 Here you can seperate the Ender Chest between worlds. Worlds in the same group have the same Ender Chest inventories, worlds in different groups have different Ender Chest inventories. You can't have multiple groups with the same name, and you can't have the same world in two or more groups. Missing worlds are automatically added to the group default. Every name will automatically be converted to lowercase.
 
