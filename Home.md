@@ -18,7 +18,7 @@ Features:
 <li>Multiworld support - separated Ender Chests between worlds</li>
 <li>Default Ender Chest for new players</li>
 </ul><p>
-<a href="http://dev.bukkit.org/bukkit-plugins/ender-chest/#w-features">
+<a href="http://www.spigotmc.org/resources/betterenderchest.2073/">
   <span class="octicon octicon-arrow-right"></span> Read more
 </a>
 </p>
