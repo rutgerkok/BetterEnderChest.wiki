@@ -1,6 +1,18 @@
+### 2.2.6 for Spigot 1.8-R0.1 <small>(November 29, 2014, [download](http://www.spigotmc.org/resources/betterenderchest.2073/download?version=6961))</small>.  
+
+* Updated to Spigot 1.8.
+* As a result of a change made by Mojang to item NBT saving, items are now saved with their name instead of id. Old chests will still load fine.
+
+### 2.2.5 for CraftBukkit 1.7.10-R0.1 <small>(July 31, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/45-better-ender-chest-v2-2-5/))</small>
+
+* Fixed a bug in flatfile importer that caused a StackOverflowError. Thanks @otherwise777!
+* Updated the MultiInv importer for UUID support in MultiInv 2.3.0.
+* Fixed chests not importing from MultiInv when a world wasn't assigned to a group.
+* Fixed {{{/bec reload}}} not reloading database connection settings.
+
 ### 2.2.4 for CraftBukkit 1.7.10-R0.1 <small>(July 9, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/44-better-ender-chest-v2-2-4/))</small>
 
-* •Updated to be compatible with Minecraft 1.7.10.
+* Updated to be compatible with Minecraft 1.7.10.
 
 ### 2.2.3 for CraftBukkit 1.7.9-R0.1 <small>(June 14, 2014, [download](http://dev.bukkit.org/bukkit-plugins/ender-chest/files/43-better-ender-chest-v2-2-3/))</small>
 
