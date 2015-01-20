@@ -40,6 +40,7 @@ Features:
 <ul>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Lockette-guide">Lockette guide</a></li>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/LWC-guide">LWC guide</a></li>
+<li><a href="/rutgerkok/BetterEnderChest/wiki/BlockLocker-guide">BlockLocker guide</a></li>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Multiworld-guide">Multiworld guide</a></li>
 <li><a href="http://minecraft-mp.com/plugin/betterenderchest/">Servers</a></li>
 <li><a href="/rutgerkok/BetterEnderChest">Source code</a></li>
