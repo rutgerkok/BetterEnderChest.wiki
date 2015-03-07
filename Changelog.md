@@ -1,5 +1,15 @@
+### 2.2.8 for Spigot 1.8.3-R0.1
+###### March 7, 2015, [download](http://www.spigotmc.org/resources/betterenderchest.2073/download?version=16280)
+
+* Update to be compatible with Spigot 1.8.3. (Spigot 1.8.0 is no longer supported by this file, use 2.2.7.)
+* Removed the UUID converter. If you haven't converted by now, you're too late: many people have already changed their name, so their UUID can no longer be looked up.
+* MySQL: improved JSON reading and writing to support some tags Forge mods added.
+* `/bec give` can now add NBT data to items, same format as vanilla Minecraft.
+* `/bec give` can now use Mojang material names too. (Bukkit material names are still supported.)
+* Removed the limit (was 64) from `/bec give` on how many items can be given at once.
+
 ### 2.2.7 for Spigot 1.8-R0.1
-###### January 19, 2015, [download](http://www.spigotmc.org/resources/betterenderchest.2073/update?update=11162)
+###### January 19, 2015, [download](http://www.spigotmc.org/resources/betterenderchest.2073/download?version=11144)
 
 * Updated LWC bridge to add support for UUIDs.
 * Fixed an error in the LWC bridge: protecting a sign attached to an Ender Chest no longer makes BetterEnderChest think the owner of the sign is the owner of the Ender Chest.
