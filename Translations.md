@@ -3,8 +3,8 @@ As of BetterEnderChest 2.0, there is also a translations file. Not all messages 
 ## Available translations:
 
 * English (included in plugin)
-* Dutch (on this page)
-* Russian (on this page)
+* [Dutch](#dutch)
+* [Russian](#russian)
 
 ## Some notes:
 
