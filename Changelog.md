@@ -1,3 +1,13 @@
+### 2.3.0 for Spigot 1.8.4-R0.1
+###### May 20, 2015, [download](http://www.spigotmc.org/resources/betterenderchest.2073/download?version=25906)
+
+* Updated to be compatible with Spigot 1.8.4 (and Spigot 1.8.5). No longer compatible with Spigot 1.8.3 or earlier.
+* File-based saving and loading now happens on another thread and therefore no longer pauses the server when reading/writing data.
+* Ender Chests can now be unloaded when the chest is closed, but the owner is still online.
+* Default autosave interval has been set to 5 seconds. (Keep in mind that unchanged chests aren't saved.)
+* Removed the settings AutoSave.saveTickIntervalTicks and AutoSave.chestsPerSaveTick. Now that saving and loading does no longer pauses the server, these are no longer necessary.
+* Updated MyWorlds importer to use UUIDs.
+
 ### 2.2.8 for Spigot 1.8.3-R0.1
 ###### March 7, 2015, [download](http://www.spigotmc.org/resources/betterenderchest.2073/download?version=16280)
 
