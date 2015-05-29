@@ -2,8 +2,7 @@ The config file is located in `plugins/BetterEnderChest/config.yml`. The default
 
 ```yaml
 BetterEnderChest:
-  lastModifiedByVersion: 2.2.3
-  language: en
+  lastModifiedByVersion: 2.3.0  language: en
   useUUIDs: true
   drop: OBSIDIAN
   dropSilkTouch: ITSELF
@@ -14,8 +13,6 @@ BetterEnderChest:
   manualWorldgroupManagement: false
 AutoSave:
   autoSaveIntervalSeconds: 300
-  saveTickIntervalTicks: 10
-  chestsPerSaveTick: 3
 PrivateEnderChest:
   rankUpgrades: 2
   defaultSlots: 27
@@ -78,12 +75,6 @@ You can disable this, if you want. This allows for some interesting possibilitie
 
 ### AutoSave.autoSaveIntervalSeconds
 During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. This settings controls the frequency of the autosave. The autosave queue unloads the unused inventories, so make sure there are still frequent autosaves. For server networks it is recommend to set this to a low value, like 2 seconds. Chests are only saved when there are actually changes made to the chest, so this shouldn't cause lag.
-
-### AutoSave.saveTickIntervalTicks
-During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. After that, there is a frequent saveTick that saves some Ender Chests, and unloads them if necessary. This setting controls how often the saveTick is executed. There are normally 20 ticks in a second.
-
-### AutoSave.chestsPerSaveTick
-During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. After that, there is a frequent saveTick that saves some Ender Chests, and unloads them if necessary. This settings controls the amount of chests that get saved during the saveTick.
 
 ### PrivateEnderChest.rankUpgrades
 The number of upgrades that are available. More permission checks have to be done when this made higher, so don't make this higher than necesarry.
