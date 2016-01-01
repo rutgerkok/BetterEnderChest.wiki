@@ -2,7 +2,8 @@ The config file is located in `plugins/BetterEnderChest/config.yml`. The default
 
 ```yaml
 BetterEnderChest:
-  lastModifiedByVersion: 2.3.0  language: en
+  lastModifiedByVersion: 2.3
+  language: en
   useUUIDs: true
   drop: OBSIDIAN
   dropSilkTouch: ITSELF
@@ -12,7 +13,8 @@ BetterEnderChest:
   lockChestsOnError: true
   manualWorldgroupManagement: false
 AutoSave:
-  autoSaveIntervalSeconds: 300
+  autoSaveIntervalSeconds: 5
+IllegalItems: []
 PrivateEnderChest:
   rankUpgrades: 2
   defaultSlots: 27
@@ -29,6 +31,7 @@ Database:
   databaseName: minecraft
   username: root
   password: ''
+  useUtf8: true
 ```
 
 ### BetterEnderChest.lastModifiedByVersion
@@ -75,6 +78,103 @@ You can disable this, if you want. This allows for some interesting possibilitie
 
 ### AutoSave.autoSaveIntervalSeconds
 During each autosave, the plugin adds all loaded Ender Chests to the autosave queue. This settings controls the frequency of the autosave. The autosave queue unloads the unused inventories, so make sure there are still frequent autosaves. For server networks it is recommend to set this to a low value, like 2 seconds. Chests are only saved when there are actually changes made to the chest, so this shouldn't cause lag.
+
+### IllegalItems
+*Note: the `IllegalItems` feature was added in BetterEnderChest 2.3.*
+
+A list of items that may not be placed in chests. A few examples:
+
+#### Checking for a name
+```yaml
+IllegalItems:
+- check: customName
+  for: Key
+```
+Items named "Key" (case sensitive) cannot be placed in Ender Chests.
+
+#### Checking for two names
+```yaml
+IllegalItems:
+- check: customName
+  for: Golden Key
+- check: customName
+  for: Rusty Key
+```
+Items named "Golden Key" or "Rusty Key" (case sensitive) cannot be placed in Ender Chests.
+
+#### Checking for a lore of a single line
+```yaml
+IllegalItems:
+- check: lore
+  for: ["Forbidden lore"]
+```
+Items with a lore of exactly one line, reading "Forbidden lore" (case sensitive) cannot be placed in Ender Chests.
+
+Because a lore can be multiple lines, the `for`-value needs to be a list: it needs to be enclosed in brackets, even when checking for only a single line (like in the above example).
+
+#### Checking for a lore of multiple lines
+```yaml
+IllegalItems:
+- check: lore
+  for: ["Forbidden", "lore"]
+```
+Items with a lore of exactly two lines, the first line reading "Forbidden", the second one reading "lore" (both case sensitive) cannot be placed in Ender Chests.
+
+#### Checking for either a custom name or a lore
+```yaml
+IllegalItems:
+- check: customName
+  for: "Key"
+- check: lore
+  for: ["Forbidden lore"]
+```
+Items with a name of "Key" (case sensitive) **or** a lore of exactly one line, reading "Forbidden lore" (case sensitive) cannot be placed in Ender Chests.
+
+#### Checking for items with both a lore and a custom name
+```yaml
+IllegalItems:
+- check: customName
+  for: "Key"
+  and:
+    check: lore
+    for: ["Forbidden lore"]
+```
+Items with a name of "Key" (case sensitive) **and** a lore of exactly one line, reading "Forbidden lore" (case sensitive) cannot be placed in Ender Chests.
+
+#### A note on color codes
+Item names can have colour codes. Don't forget to add them
+
+#### Checking the custom name using a regular expression
+[Regular expressions](https://en.wikipedia.org/wiki/Regular_expression) are also available for advanced users:
+
+```yaml
+IllegalItems:
+- check: customName
+  forRegex: ^Key
+```
+Items with a name starting with "Key" (case sensitive) cannot be placed in Ender Chests.
+
+#### Checking the lore using a regular expression
+```yaml
+IllegalItems:
+- check: lore
+  forRegex: ^Forbidden[\n ]lore$
+```
+Items with a lore of either one line reading "Forbidden lore", or two lines reading "Forbidden" and "lore" (all case sensitive), cannot be placed in Ender Chests.
+
+Note that although `check` has been set to `lore`, `forRegex` is not a list. Previously, `for` had to be a list, but when using a regex you must use `\n` to check for a new line. The following two examples are equivalent:
+
+```yaml
+IllegalItems:
+- check: lore
+  for: ["Forbidden", "lore"]
+```
+
+```yaml
+IllegalItems:
+- check: lore
+  forRegex: ^Forbidden\nlore$
+```
 
 ### PrivateEnderChest.rankUpgrades
 The number of upgrades that are available. More permission checks have to be done when this made higher, so don't make this higher than necesarry.
