@@ -142,7 +142,17 @@ IllegalItems:
 Items with a name of "Key" (case sensitive) **and** a lore of exactly one line, reading "Forbidden lore" (case sensitive) cannot be placed in Ender Chests.
 
 #### A note on color codes
-Item names can have colour codes. Don't forget to add them
+Item names can have colour codes. Don't forget to add them. You can use both the & and § symbol.
+
+```
+IllegalItems:
+- check: customName
+  for: '&rKey'
+```
+
+Items with a name of "Key" (case sensitive), prefixed with the 'reset' color code, cannot be placed in Ender Chests.
+
+When using regular expressions (see below), you can only use the § (section sign) symbol to check for color codes.
 
 #### Checking the custom name using a regular expression
 [Regular expressions](https://en.wikipedia.org/wiki/Regular_expression) are also available for advanced users:
