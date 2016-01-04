@@ -82,7 +82,7 @@ During each autosave, the plugin adds all loaded Ender Chests to the autosave qu
 ### IllegalItems
 *Note: the `IllegalItems` feature was added in BetterEnderChest 2.3.*
 
-A list of items that may not be placed in chests. A few examples:
+A list of items that may not be placed in chests. A lot is possible, but lets start simple.
 
 #### Checking for a name
 ```yaml
@@ -90,17 +90,26 @@ IllegalItems:
 - check: customName
   for: Key
 ```
-Items named "Key" (case sensitive) cannot be placed in Ender Chests.
+This example checks whether the custom name matches "Key". It is case sensitive. If you don't want that, add the following:
+```yaml
+IllegalItems:
+- check: customName
+  for: Key
+  ignoring: case
+```
+Now items named "key" or "KEY" are also blocked.
 
 #### Checking for two names
 ```yaml
 IllegalItems:
 - check: customName
   for: Golden Key
+  ignoring: case
 - check: customName
   for: Rusty Key
+  ignoring: case
 ```
-Items named "Golden Key" or "Rusty Key" (case sensitive) cannot be placed in Ender Chests.
+Items named "Golden Key" or "Rusty Key" (both case insensitive) cannot be placed in Ender Chests.
 
 #### Checking for a lore of a single line
 ```yaml
@@ -110,7 +119,16 @@ IllegalItems:
 ```
 Items with a lore of exactly one line, reading "Forbidden lore" (case sensitive) cannot be placed in Ender Chests.
 
-Because a lore can be multiple lines, the `for`-value needs to be a list: it needs to be enclosed in brackets, even when checking for only a single line (like in the above example).
+Because a lore can be multiple lines, the `for`-value needs to be a list: it needs to be enclosed in brackets, even when checking for only a single line (like in this example).
+
+Like for custom names, it is possible to make the check case insensitive:
+
+```yaml
+IllegalItems:
+- check: lore
+  for: ["Forbidden lore"]
+  ignoring: case
+```
 
 #### Checking for a lore of multiple lines
 ```yaml
@@ -141,18 +159,41 @@ IllegalItems:
 ```
 Items with a name of "Key" (case sensitive) **and** a lore of exactly one line, reading "Forbidden lore" (case sensitive) cannot be placed in Ender Chests.
 
-#### A note on color codes
-Item names can have colour codes. Don't forget to add them. You can use both the & and § symbol.
+#### An important note on color codes
+Item names and lores can have color codes. The following text will be about custom item names, but it is applicable to item lores as well.
 
+When an item has a custom name of `§rKey` ('Key' with a reset color code before it), `for: Key` won't match. You will need to write:
 ```
 IllegalItems:
 - check: customName
   for: '&rKey'
 ```
 
-Items with a name of "Key" (case sensitive), prefixed with the 'reset' color code, cannot be placed in Ender Chests.
+Using this rule, items with a custom name of "Key" (case sensitive), prefixed with the 'reset' color code, cannot be placed in Ender Chests. The single quotes around `&rKey` are required, as the character `&` is a control character.
 
-When using regular expressions (see below), you can only use the § (section sign) symbol to check for color codes.
+If you want to ignore colors altogether, you can use this:
+
+```
+IllegalItems:
+- check: customName
+  for: 'Key'
+  ignoring: color
+```
+
+This will match items with a custom name of 'Key' (case sensitive), no matter which color the name is in.
+
+If you want to ignore both colors and letter case, use the following:
+
+```
+IllegalItems:
+- check: customName
+  for: 'Key'
+  ignoring: [color, case]
+```
+
+This will match items with a custom name of 'Key' (case insensitive), no matter which color the name is in.
+
+When using regular expressions (see below), you can only use the § (section sign) symbol to check for color codes. **In regular expressions, the & character is not translated automatically to a §**.
 
 #### Checking the custom name using a regular expression
 [Regular expressions](https://en.wikipedia.org/wiki/Regular_expression) are also available for advanced users:
@@ -185,6 +226,16 @@ IllegalItems:
 - check: lore
   forRegex: ^Forbidden\nlore$
 ```
+
+To ignore color codes and letter case, you can use the following example:
+
+```yaml
+IllegalItems:
+- check: lore
+  forRegex: ^Forbidden\nlore$
+  ignoring: [color, case]
+```
+Items with a lore of either two lines reading "Forbidden" and "lore" (case insensitive, lines can be in any color), cannot be placed in Ender Chests.
 
 ### PrivateEnderChest.rankUpgrades
 The number of upgrades that are available. More permission checks have to be done when this made higher, so don't make this higher than necesarry.
