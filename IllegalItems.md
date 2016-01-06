@@ -23,7 +23,7 @@ IllegalItems:
 ```
 This example checks whether the custom name of an item matches "Key". It is case sensitive.
 
-If you don't want that, add the following:
+If you don't want the check to be case sensitive, add the following:
 ```yaml
 IllegalItems:
 - check: customName
@@ -116,24 +116,24 @@ If you want to ignore colors altogether, you can use this:
 ```
 IllegalItems:
 - check: customName
-  for: 'Key'
   ignoring: color
+  for: 'Key'
 ```
 
-This will match items with a custom name of 'Key' (case sensitive), no matter which color the name is in.
+This will match items with a custom name of 'Key' (case sensitive), no matter which color the name is in. **When using this method, there must be no color codes in `for: 'Key'`.** The `ignoring: color` option works by removing the color from the item name first (so an item named '&2Key' is read as if it were named 'Key') and then comparing it to the text after `for: `. So when the text after `for: ` contains color codes, the check would always fail.
 
 If you want to ignore both colors and letter case, use the following:
 
 ```
 IllegalItems:
 - check: customName
-  for: 'Key'
   ignoring: [color, case]
+  for: 'Key'
 ```
 
 This will match items with a custom name of 'Key' (case insensitive), no matter which color the name is in.
 
-When using regular expressions (see below), you can only use the § (section sign) symbol to check for color codes. **In regular expressions, the & character is not translated automatically to a §**.
+When using regular expressions (see below), you can only use the § (section sign) symbol to check for color codes. **In regular expressions, the & character is not translated automatically to a §**. Also, the regex must not contain color codes when `ignoring: color` is present.
 
 # Regular expressions
 This is for advanced users. [Regular expressions](https://en.wikipedia.org/wiki/Regular_expression), also called regex, are a powerful way to check the syntax of some text.
