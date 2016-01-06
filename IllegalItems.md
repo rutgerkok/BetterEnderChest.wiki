@@ -103,7 +103,7 @@ Now diamonds named "Key" and with a lore of a single line ("Forbidden lore", cas
 Item names and lores can have color codes. The following text will be about custom item names, but it is applicable to item lores as well.
 
 When an item has a custom name of `§rKey` ('Key' with a reset color code before it), `for: Key` won't match. You will need to write:
-```
+```yaml
 IllegalItems:
 - check: customName
   for: '&rKey'
@@ -113,7 +113,7 @@ Using this rule, items with a custom name of "Key" (case sensitive), prefixed wi
 
 If you want to ignore colors altogether, you can use this:
 
-```
+```yaml
 IllegalItems:
 - check: customName
   ignoring: color
@@ -124,7 +124,7 @@ This will match items with a custom name of 'Key' (case sensitive), no matter wh
 
 If you want to ignore both colors and letter case, use the following:
 
-```
+```yaml
 IllegalItems:
 - check: customName
   ignoring: [color, case]
