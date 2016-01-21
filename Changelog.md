@@ -1,3 +1,18 @@
+### 2.4.0 for Spigot 1.8.8-R0.1
+###### Januari 21, 2016, [download](https://www.spigotmc.org/resources/betterenderchest.2073/download?version=64104)
+
+* Added permission node `betterenderchest.user.insert`. This note is granted automatically be default. If a player doesn't have this node, he/she will not be able to place items in a chest (but still take items).
+* Added more debug messages when the setting `BetterEnderChest.showDebugMessages` is set to true.
+* Added `IllegalItems` setting, that allows you to prevent players from inserting items with a certain id, name or lore (or a combination of those). The setting is [documented here](https://github.com/rutgerkok/BetterEnderChest/wiki/IllegalItems).
+
+### 2.3.1 for Spigot 1.8.8-R0.1
+###### June 7, 2015, [download](https://www.spigotmc.org/resources/betterenderchest.2073/download?version=28553)
+
+* Fixed a bug with MySQL chest loading when a player had no Ender Chest.
+* Fixed a bug when no database connection can be made.
+* Disabled UTF-8 support for existing installations, New installations can still turn it on manually.
+* Now using utf8 instead of utf8mb4 encoding in MySQL, to restore compatibility with older MySQL versions. (Minecraft can't display those characters anyway.)
+
 ### 2.3.0 for Spigot 1.8.4-R0.1
 ###### May 20, 2015, [download](http://www.spigotmc.org/resources/betterenderchest.2073/download?version=25906)
 
