@@ -1,5 +1,5 @@
 ### 2.4.0 for Spigot 1.8.8-R0.1
-###### Januari 21, 2016, [download](https://www.spigotmc.org/resources/betterenderchest.2073/download?version=64104)
+###### January 21, 2016, [download](https://www.spigotmc.org/resources/betterenderchest.2073/download?version=64104)
 
 * Added permission node `betterenderchest.user.insert`. This note is granted automatically be default. If a player doesn't have this node, he/she will not be able to place items in a chest (but still take items).
 * Added more debug messages when the setting `BetterEnderChest.showDebugMessages` is set to true.
