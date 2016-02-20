@@ -1,3 +1,9 @@
+### 2.4.1 for Spigot 1.8.8-R0.1
+###### Februari 20, 2016, [download](https://www.spigotmc.org/resources/betterenderchest.2073/download?version=69826)
+
+* Fixed compatibility with ProRecipes (thanks mcgrizzz!)
+* Fixed shift-clicking not always placing items in the correct slot
+
 ### 2.4.0 for Spigot 1.8.8-R0.1
 ###### January 21, 2016, [download](https://www.spigotmc.org/resources/betterenderchest.2073/download?version=64104)
 
