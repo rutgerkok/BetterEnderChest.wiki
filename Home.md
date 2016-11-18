@@ -28,7 +28,7 @@ Features:
     <td>
 <ul>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Installation">Installation</a></li>
-<li><a href="/rutgerkok/BetterEnderChest/wiki/Changelog">Changelog</a></li>
+<li><a href="/rutgerkok/BetterEnderChest/releases">Changelog</a></li>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Commands">Commands</a></li>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Configuration">Configuration</a></li>
 <li><a href="/rutgerkok/BetterEnderChest/wiki/Permissions">Permissions</a></li>
