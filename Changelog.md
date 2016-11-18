@@ -1,3 +1,5 @@
+*See the [releases page for newer versions](https://github.com/rutgerkok/BetterEnderChest/releases)*
+
 ### 2.4.1 for Spigot 1.8.8-R0.1
 ###### Februari 20, 2016, [download](https://www.spigotmc.org/resources/betterenderchest.2073/download?version=69826)
 
