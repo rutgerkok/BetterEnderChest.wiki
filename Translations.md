@@ -41,8 +41,8 @@ PLAYER_NOT_SEEN_ON_SERVER: Игрок %s никогда не появлялся 
 PRIVATE_CHEST_TITLE: Эндер-сундук (%s)
 PUBLIC_CHEST_CLOSE_MESSAGE: Это публичный эндер-сундук, его ресурсы доступны всем игрокам.
 PUBLIC_CHEST_TITLE: Эндер-сундук (Публичный сундук)
-CAN_ONLY_OPEN_OWN_CHEST: Je kunt alleen je eigen Enderkist openen.
+CAN_ONLY_OPEN_OWN_CHEST: Вы можете открыть только свой эндер-сундук.
 OVERFLOWING_CHEST_CLOSE: Некоторые слоты в этом эндер-сундуке были отключены, но почему-то предметы были в этих слотах. Выкидываем их на землю.
 GROUP_NOT_FOUND: Группа инвентаря %s не найдена.
-ITEM_NOT_ALLOWED: This item may not be placed in Ender Chests.
+ITEM_NOT_ALLOWED: Этот предмет не может быть помещен в эндер-сундук.
 ```
