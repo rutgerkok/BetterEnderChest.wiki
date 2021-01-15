@@ -5,6 +5,7 @@ As of BetterEnderChest 2.0, there is also a translations file. If you have made 
 * English (included in plugin)
 * [Dutch](#dutch)
 * [Russian](#russian)
+* [German](#german)
 
 ## Some notes:
 
@@ -45,4 +46,27 @@ CAN_ONLY_OPEN_OWN_CHEST: Вы можете открыть только свой 
 OVERFLOWING_CHEST_CLOSE: Некоторые слоты в этом эндер-сундуке были отключены, но почему-то предметы были в этих слотах. Выкидываем их на землю.
 GROUP_NOT_FOUND: Группа инвентаря %s не найдена.
 ITEM_NOT_ALLOWED: Этот предмет не может быть помещен в эндер-сундук.
+```
+
+##German
+
+Translated by [X00LA](https://github.com/X00LA/German-Spigot-Bukkit-Plugin-Translations)
+
+```yaml
+CAN_ONLY_OPEN_OWN_CHEST: Du kannst nur deine eigene Endertruhe öffnen!
+DEFAULT_CHEST_TITLE: Bearbeiten der Standard Endertruhe
+ENDER_CHESTS_DISABLED: Endertruhen wurden deaktiviert, da Truhen nicht gespeichert oder 
+  geladen werden können. Bitte den Administrator 
+  dieses Servers, in die Konsole zu schauen.
+GROUP_NOT_FOUND: Die Gruppe, in der sich das Inventar %s befinden sollte, 
+  wurde nicht gefunden.
+ITEM_NOT_ALLOWED: Dieser Gegenstand darf nicht in Endertruhen platziert werden.
+NO_PERMISSION: Du hast keine Berechtigung das zu tun.
+OVERFLOWING_CHEST_CLOSE: Einige Slots in dieser Endertruhe waren deaktiviert, aber 
+  irgendwie befanden sich Gegenstände in diesen Slots. Lies sie auf den Boden fallen.
+PLAYER_NOT_SEEN_ON_SERVER: Der/Die Spieler(in) %s wurde auf diesem Server nie gesehen.
+PRIVATE_CHEST_TITLE: Endertruhe (%s)
+PUBLIC_CHEST_CLOSE_MESSAGE: Dies war eine öffentliche Endertruhe. Denke daran, dass 
+  deine Gegenstände nicht sicher sind.
+PUBLIC_CHEST_TITLE: Endertruhe (Öffentliche Truhe)
 ```
