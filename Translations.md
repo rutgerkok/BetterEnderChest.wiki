@@ -48,7 +48,7 @@ GROUP_NOT_FOUND: Группа инвентаря %s не найдена.
 ITEM_NOT_ALLOWED: Этот предмет не может быть помещен в эндер-сундук.
 ```
 
-##German
+## German
 
 Translated by [X00LA](https://github.com/X00LA/German-Spigot-Bukkit-Plugin-Translations)
 
