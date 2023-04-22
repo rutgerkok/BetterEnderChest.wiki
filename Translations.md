@@ -6,6 +6,7 @@ As of BetterEnderChest 2.0, there is also a translations file. If you have made 
 * [Dutch](#dutch)
 * [Russian](#russian)
 * [German](#german)
+* [Taiwanese](#台灣文)
 
 ## Some notes:
 
@@ -69,4 +70,23 @@ PRIVATE_CHEST_TITLE: Endertruhe (%s)
 PUBLIC_CHEST_CLOSE_MESSAGE: Dies war eine öffentliche Endertruhe. Denke daran, dass 
   deine Gegenstände nicht sicher sind.
 PUBLIC_CHEST_TITLE: Endertruhe (Öffentliche Truhe)
+```
+
+## Taiwanese 台灣文
+
+Translated by [HuskyTW]
+
+```yaml
+CAN_ONLY_OPEN_OWN_CHEST: 你只能開自己的終界箱！
+DEFAULT_CHEST_TITLE: 編輯預設的終界箱
+ENDER_CHESTS_DISABLED: 終界箱無法存取，被停用了。請管理員看控制台。
+GROUP_NOT_FOUND: 找不到 %s 的身分組！
+ITEM_NOT_ALLOWED: 這個東西不能放在終界箱！
+NO_PERMISSION: 你沒有權限喔！
+OVERFLOWING_CHEST_CLOSE: 終界箱的格子壞了，但物品還在。請把物品丟在地上。
+PLAYER_NOT_SEEN_ON_SERVER: 玩家 %s 從未加入伺服器。
+PRIVATE_CHEST_TITLE:  %s 的終界箱
+PUBLIC_CHEST_CLOSE_MESSAGE: 這是公用終界箱，你的東西不安全。
+PUBLIC_CHEST_TITLE: 公用　終界箱
+
 ```
