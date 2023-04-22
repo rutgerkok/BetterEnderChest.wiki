@@ -6,7 +6,7 @@ As of BetterEnderChest 2.0, there is also a translations file. If you have made 
 * [Dutch](#dutch)
 * [Russian](#russian)
 * [German](#german)
-* [Taiwanese](#台灣文)
+* [Taiwanese](#Taiwanese)
 
 ## Some notes:
 
