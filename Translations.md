@@ -6,7 +6,7 @@ As of BetterEnderChest 2.0, there is also a translations file. If you have made 
 * [Dutch](#dutch)
 * [Russian](#russian)
 * [German](#german)
-* [Taiwanese](#Taiwanese 台灣文)
+* [Taiwanese](#Taiwanese)
 
 ## Some notes:
 
@@ -72,9 +72,9 @@ PUBLIC_CHEST_CLOSE_MESSAGE: Dies war eine öffentliche Endertruhe. Denke daran, 
 PUBLIC_CHEST_TITLE: Endertruhe (Öffentliche Truhe)
 ```
 
-## Taiwanese 台灣文
+## Taiwanese
 
-Translated by [HuskyTW]
+Translated by [HuskyTW] Taiwan Number 1!
 
 ```yaml
 CAN_ONLY_OPEN_OWN_CHEST: 你只能開自己的終界箱！
