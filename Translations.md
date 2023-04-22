@@ -74,7 +74,7 @@ PUBLIC_CHEST_TITLE: Endertruhe (Öffentliche Truhe)
 
 ## Taiwanese
 
-Translated by [HuskyTW] Taiwan Number 1!
+Translated by [HuskyTW](https://github.com/HuskyTW) Taiwan Number 1!
 
 ```yaml
 CAN_ONLY_OPEN_OWN_CHEST: 你只能開自己的終界箱！
