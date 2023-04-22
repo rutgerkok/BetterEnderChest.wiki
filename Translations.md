@@ -85,7 +85,7 @@ ITEM_NOT_ALLOWED: 這個東西不能放在終界箱！
 NO_PERMISSION: 你沒有權限喔！
 OVERFLOWING_CHEST_CLOSE: 終界箱的格子壞了，但物品還在。請把物品丟在地上。
 PLAYER_NOT_SEEN_ON_SERVER: 玩家 %s 從未加入伺服器。
-PRIVATE_CHEST_TITLE:  %s 的終界箱
+PRIVATE_CHEST_TITLE:  '%s 的終界箱'
 PUBLIC_CHEST_CLOSE_MESSAGE: 這是公用終界箱，你的東西不安全。
 PUBLIC_CHEST_TITLE: 公用　終界箱
 
