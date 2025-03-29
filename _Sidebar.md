@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/l2Q0SBZ.png)  
 
-[🡻 Download](http://www.spigotmc.org/resources/betterenderchest.2073/history)
+[🡻 Download](https://github.com/rutgerkok/BetterEnderChest/releases)
 
-[➥ View on spigotmc.org](http://www.spigotmc.org/resources/betterenderchest.2073/)  
+[➥ View on hangar.papermc.io](https://hangar.papermc.io/Rutger/BetterEnderChest/)  
 [➥ Report a bug](https://github.com/rutgerkok/BetterEnderChest/issues/new)  
